@@ -42,7 +42,7 @@ export class GuildScheduledEventRepository {
 	}
 
 	async upsertEvent(data: GuildScheduledEventRow): Promise<void> {
-		await upsertOne(GuildScheduledEvents.name, data);
+		await upsertOne(GuildScheduledEvents.insert(data));
 	}
 
 	async deleteEvent(guildId: GuildID, scheduledEventId: ScheduledEventID): Promise<void> {
@@ -74,7 +74,7 @@ export class GuildScheduledEventRepository {
 	}
 
 	async upsertRsvp(data: GuildScheduledEventRsvpRow): Promise<void> {
-		await upsertOne(GuildScheduledEventRsvps.name, data);
+		await upsertOne(GuildScheduledEventRsvps.insert(data));
 	}
 
 	async deleteRsvp(guildId: GuildID, eventId: ScheduledEventID, userId: UserID): Promise<void> {

@@ -9,6 +9,7 @@ import type {
 	GuildID,
 	InviteCode,
 	RoleID,
+	ScheduledEventID,
 	StickerID,
 	UserID,
 	VanityURLCode,
